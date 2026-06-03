@@ -6,3 +6,10 @@ if len(name) == 0:
     print("Name can not be empty")
 else:
     print(f"Hello, {name}!")
+
+# This part of the code prompts the user to enter their age and checks if the input is empty. If it is not empty, it prints the age back to the user.
+age = input("Please enter your age: ")
+if len(age) == 0:
+    print("Age can not be empty")
+else:
+    print(f"You are {age} years old.")
